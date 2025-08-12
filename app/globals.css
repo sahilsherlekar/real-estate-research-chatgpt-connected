@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body { background: white; color: #0f172a; }
+.scroll-row { overflow-x: auto; display: grid; grid-auto-flow: column; gap: 8px; grid-auto-columns: 60%; }
+@media (min-width: 640px) { .scroll-row { grid-auto-columns: 40%; } }
+@media (min-width: 1024px) { .scroll-row { grid-auto-columns: 33%; } }
+.scroll-row::-webkit-scrollbar { height: 8px; }
+.scroll-row::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 8px; }
